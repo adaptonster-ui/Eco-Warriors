@@ -1,0 +1,329 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Eco Warriors - Activities & Recycling</title>
+
+    <style>
+        body {
+            background-color: #e8f5e9;
+            font-family: Arial, sans-serif;
+            color: #222;
+            margin: 0;
+        }
+
+        header {
+            background-color: #2e7d32;
+            color: white;
+            text-align: center;
+            padding: 25px;
+            margin: 18px;
+            border-radius: 18px;
+            animation: appear 1s;
+        }
+
+        .brand {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .logo {
+            width: 100px;
+            height: 100px;
+            object-fit: contain;
+        }
+
+        header h1 {
+            font-size: 35px;
+        }
+
+        nav {
+        display: flex;
+        justify-content: center;
+        gap: 12px;
+        flex-wrap: wrap;
+        margin: 18px;
+        }
+
+        nav a {
+        background-color: #1b5e20;
+        color: white;
+        text-decoration: none;
+        text-align: center;
+        padding: 15px 22px;
+        border-radius: 12px;
+        font-size: 18px;
+        transition: 0.3s;
+        flex: 0 0 auto;
+        }
+        
+        nav a:hover {
+            background-color: #66bb6a;
+            transform: translateY(-5px);
+        }
+
+        .container {
+            width: 90%;
+            margin: 25px auto;
+        }
+
+        .box {
+            background-color: white;
+            padding: 25px;
+            margin-bottom: 20px;
+            border: 2px solid #81c784;
+            border-radius: 18px;
+            text-align: center;
+        }
+
+        h2 {
+            color: #2e7d32;
+            font-size: 30px;
+        }
+
+        .card-container {
+            display: flex;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background-color: #f1f8e9;
+            border: 1px solid #81c784;
+            border-radius: 12px;
+            padding: 15px;
+            flex: 1;
+            min-width: 200px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 5px 12px #00000030;
+        }
+
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .card h3 {
+            color: #2e7d32;
+        }
+
+        footer {
+            background-color: #1b5e20;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin: 18px;
+            border-radius: 18px;
+        }
+
+        @keyframes appear {
+            from {
+                opacity: 0;
+                transform: translateY(-20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                width: 90%;
+            }
+
+            .brand {
+                flex-direction: column;
+            }
+
+            header h1 {
+                font-size: 28px;
+            }
+
+            .logo {
+                width: 85px;
+                height: 85px;
+            }
+
+            .card-container {
+                flex-direction: column;
+            }
+
+            nav a {
+                flex: 1;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="brand">
+            <img src="logo.png"
+                 alt="Eco Warriors Logo"
+                 class="logo">
+
+            <h1>Eco Warriors</h1>
+        </div>
+
+        <p>Small Actions, Big Changes!</p>
+        <p>Protect Nature. Protect Our Future.</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="activities.html">Activities</a>
+        <a href="planting.html">Planting</a>
+        <a href="About Us.html">About Us</a>
+    </nav>
+
+    <div class="container">
+
+        <section class="box">
+            <h2>Our Activities & Recycling</h2>
+
+            <p>
+                Eco Warriors participates in different
+                activities that help protect the environment.
+                We believe that small actions can create
+                big changes.
+            </p>
+        </section>
+
+        <section class="box">
+            <h2>Environmental Activities</h2>
+
+            <div class="card-container">
+
+                <div class="card">
+                    <img src="cleanup.jpg"
+                         alt="Community clean-up">
+
+                    <h3>Community Clean-Up</h3>
+
+                    <p>
+                        We work together to collect litter
+                        and keep our surroundings clean.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <img src="planting.jpg"
+                         alt="Tree planting">
+
+                    <h3>Tree Planting</h3>
+
+                    <p>
+                        We plant trees and take care of
+                        plants to support a greener environment.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <img src="awareness.jpg"
+                         alt="Environmental awareness">
+
+                    <h3>Environmental Awareness</h3>
+
+                    <p>
+                        We encourage people to learn about
+                        environmental problems and solutions.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="box">
+            <h2>Learn About Recycling</h2>
+
+            <p>
+                Recycling helps reduce waste by turning
+                used materials into useful resources.
+            </p>
+
+            <div class="card-container">
+
+                <div class="card">
+                    <img src="paper.jpg"
+                         alt="Paper recycling">
+
+                    <h3>Paper</h3>
+
+                    <p>
+                        Used paper and cardboard can be
+                        collected and recycled.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <img src="plastic.jpg"
+                         alt="Plastic recycling">
+
+                    <h3>Plastic</h3>
+
+                    <p>
+                        Reusable plastic containers can be
+                        sorted and sent for recycling.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <img src="recycling.jpg"
+                         alt="Recyclable materials">
+
+                    <h3>Metal & Glass</h3>
+
+                    <p>
+                        Metal cans and glass containers
+                        can be collected for recycling.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="box">
+            <h2>Remember the 3Rs!</h2>
+
+            <div class="card-container">
+
+                <div class="card">
+                    <h3>Reduce</h3>
+                    <p>Use fewer materials and avoid unnecessary waste.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Reuse</h3>
+                    <p>Find new ways to use items instead of throwing them away.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Recycle</h3>
+                    <p>Separate recyclable materials so they can be processed again.</p>
+                </div>
+
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>Eco Warriors | Protecting Our Planet</p>
+        <p>Protect Nature. Protect Our Future.
+        <hr>
+        Created by:del pilar & dela peña | 10-aguinaldo</</p>
+    </footer>
+
+</body>
+</html>
